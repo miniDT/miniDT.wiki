@@ -5,15 +5,25 @@
 * Alignment analysis from survey: [August18](https://www.dropbox.com/s/6zdel0aog8gtiia/DTAlignment-August.pdf?dl=0) - [September18](https://www.dropbox.com/s/3a8e0wvc337z2gq/DTAlignment-September.pdf?dl=0)
 * Geometry Survey reports: [August18](https://edms.cern.ch/document/2014934) - [September18 - with schematics of reference frames](https://edms.cern.ch/document/2027665/1)
 
-### List of relevant runs
+## August 2018
+Notes:
+* From the trigger system: 4 trigger signals (LEMMA1-4)  + 16-bit event number
+   * LEMMA3 is used for synchronization (reference for computing the drift time)
+   * Event number acquired as 4 separate 4-bit words, interpreted offline.
+* Event number bits #2,3 of (1,138) were swapped - fixed after run 309. Bits #1,2 of (0,138) are also swapped but were not fixed in HW
+* Event number words were zero-suppressed due to a bug in firmware. 
+   * Easy fix: missing words are assumed to be zeros in the offline analysis.
+* In ~0.3% of events, one of the 4 event number words appears to be lost (even if non-zero), **for unknown reasons (???)**
+   * These events are identified and discarded since the event number cannot (in general) be recovered 
+* Likewise, LEMMA3 signal missing in ~0.4% of events, also **for unknown reasons (???)**
+   * Discarded as well (no sync possible, maybe could use one of the other signals instead?)
 
-**August**
- 
-Full list:
+
+Full list of good runs:
 * mu+: 258 259 260 261 262 263
 * e+: 331 332 333 334 335 336 337 338 339 340 343 344 345 346 347 348 349 351 352 353
 
-Annotations:
+Annotated:
 
 | Runs | comments | 
 |------|---------|
@@ -22,6 +32,8 @@ Annotations:
 | 262 | mu+ 18 GeV ; energy might have changed during run|
 | 263 | mu+ 22 GeV |
 |     | _runs inbetween for various tests, with/without target_ |
+| _since run 309_ | _Corrected swap of bits #2,3 of (1,138) in HW_ |
+| _since run 311_ | _Masked last column of chamber 2 to reduce rate_  |
 | 331,332 | e+ 45 GeV, full trigger | 
 | since 333 | scintillator "la paletta" moved towards the beam |
 | 333- 345 | e+ 45 GeV |
@@ -32,9 +44,12 @@ Annotations:
 <br>
 <br>
 
-**September** 
+## September 2018 
+Notes:
+* Zero-suppression of trigger words was fixed.
+* Apparently **no missing event number words or trigger words (TBC??)**
 
-Full list:
+Full list of good runs:
 * mu+: 453 454 456 457 460 461 462 463 465 466 467
 * e+: 501 502 503 505 506 507 508 509 510 511 512 513 516 519 520 523 524 525 526 528 529 530 531 532 533
 
