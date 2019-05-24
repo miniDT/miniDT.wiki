@@ -5,6 +5,11 @@
 * Alignment analysis from survey: [August18](https://www.dropbox.com/s/6zdel0aog8gtiia/DTAlignment-August.pdf?dl=0) - [September18](https://www.dropbox.com/s/3a8e0wvc337z2gq/DTAlignment-September.pdf?dl=0)
 * Geometry Survey reports: [August18](https://edms.cern.ch/document/2014934) - [September18 - with schematics of reference frames](https://edms.cern.ch/document/2027665/1)
 
+### Presentations
+* [27 Jul 18 - Chamber production](https://agenda.infn.it/event/16246/contributions/33305/)
+* [7 Sept 18 - first look at DT in August TB ](https://agenda.infn.it/event/16366/contributions/33757/)
+* [26 Oct 18 - trigger timing and efficiency](https://agenda.infn.it/event/17198/contributions/35861/)
+
 ## August 2018
 Notes:
 * From the trigger system: 4 trigger signals (LEMMA1-4)  + 16-bit event number
@@ -47,7 +52,7 @@ Annotated:
 ## September 2018 
 Notes:
 * Zero-suppression of trigger words was fixed.
-* Apparently **no missing event number words or trigger words (TBC??)**
+* Trigger and event number words are no longer occasionally missing (cfr. August) [Nazar, slide 4](https://agenda.infn.it/event/17198/contributions/35861/attachments/25083/28633/2018_10_26_bartosik_v1.pdf)
 
 Full list of good runs:
 * mu+: 453 454 456 457 460 461 462 463 465 466 467
