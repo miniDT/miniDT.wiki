@@ -6,14 +6,18 @@
 * Geometry Survey reports: [August18](https://edms.cern.ch/document/2014934) - [September18 - with schematics of reference frames](https://edms.cern.ch/document/2027665/1)
 
 ### Presentations
-* [27 Jul 18 - Chamber production](https://agenda.infn.it/event/16246/contributions/33305/)
-* [7 Sept 18 - first look at DT in August TB ](https://agenda.infn.it/event/16366/contributions/33757/)
-* [26 Oct 18 - trigger timing and efficiency](https://agenda.infn.it/event/17198/contributions/35861/)
+* [27 Jul 18 - Marco - Status of chamber production](https://agenda.infn.it/event/16246/contributions/33305/)
+* [7 Sept 18 - Jacopo - first look at DT in August TB ](https://agenda.infn.it/event/16366/contributions/33757/)
+* [26 Oct 18 - Nazar - trigger timing and efficiency](https://agenda.infn.it/event/17198/contributions/35861/)
+* [30 Nov 18 - Nazar - Offline event search, meantimer, mltiple hits](https://agenda.infn.it/event/17431/contributions/36922/)
+* [18 Jan 2019 - Nazar - Trigger Efficiency esitimation ](https://agenda.infn.it/event/17892/contributions/83524/)
+
 
 ## August 2018
 Notes:
 * From the trigger system: 4 trigger signals (LEMMA1-4)  + 16-bit event number
    * LEMMA3 is used for synchronization (reference for computing the drift time)
+   * LEMMA1 and LEMMA2 were not connected properly (by looking at pictures of the connector; also cf. [[Nazar, slide 4](https://agenda.infn.it/event/17198/contributions/35861/attachments/25083/28633/2018_10_26_bartosik_v1.pdf)])
    * Event number acquired as 4 separate 4-bit words, interpreted offline.
 * Event number bits #2,3 of (1,138) were swapped - fixed after run 309. Bits #1,2 of (0,138) are also swapped but were not fixed in HW
 * Event number words were zero-suppressed due to a bug in firmware. 
@@ -51,8 +55,10 @@ Annotated:
 
 ## September 2018 
 Notes:
-* Zero-suppression of trigger words was fixed.
-* Trigger and event number words are no longer occasionally missing (cfr. August) [Nazar, slide 4](https://agenda.infn.it/event/17198/contributions/35861/attachments/25083/28633/2018_10_26_bartosik_v1.pdf)
+* Compared to August TB:
+   * Zero-suppression of trigger words was fixed.
+   * LEMMA1-3 triggers and event number words are no longer occasionally missing (cfr. August) [[Nazar, slide 4](https://agenda.infn.it/event/17198/contributions/35861/attachments/25083/28633/2018_10_26_bartosik_v1.pdf)]
+* Jitter between LEMMA1,2,3 signals: 1 TDC count. Overall jitter of the trigger is ~3ns according to Erik)
 
 Full list of good runs:
 * mu+: 453 454 456 457 460 461 462 463 465 466 467
