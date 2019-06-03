@@ -16,6 +16,12 @@
 ## August 2018
 Notes:
 * From the trigger system: 4 trigger signals (LEMMA1-4)  + 16-bit event number
+   * Word assignment: 
+      * (0,129) -> LEMMA1
+      * (0,130) -> LEMMA2
+      * (1,129) -> LEMMA3 
+      * (1,130) -> LEMMA4
+      * 16-bit event number word: (1,138), (1,137), (0,138), (0,137) (most to least significant)
    * LEMMA3 is used for synchronization (reference for computing the drift time)
    * LEMMA1 and LEMMA2 were not connected properly (by looking at pictures of the connector; also cf. [[Nazar, slide 4](https://agenda.infn.it/event/17198/contributions/35861/attachments/25083/28633/2018_10_26_bartosik_v1.pdf)])
    * Event number acquired as 4 separate 4-bit words, interpreted offline.
