@@ -9,6 +9,6 @@ Additional 8 trigger channels 131-138 (???)
    * (1,138), (1,137), (0,138), (0,137): 16-bit event number in 2018 LEMMA TB (most to least significant nibbles)
 
 ### Selection of trigger modes 
-1. vs. external trigger (e.g. on bit (1,129))
-1. vs. internal trigger (bit 139); note that this implies 25 ns flat jitter
+1. vs. external trigger, with configurable bit
+   * e.g. (1,129) as in TBs; (0|1, 139) (internal trigger)
 1. triggerless (event search with offline meantimer)
