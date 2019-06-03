@@ -1,4 +1,5 @@
 miniDT SW and analysis documentation
 
 * [DAQ info](https://docs.google.com/document/d/1NVf-md4wWbzJiuXBUGNGjXEyVKH1HYy9dnekqHxCBdQ/edit)
+* [40 MHz Readout](https://docs.google.com/document/d/1iOmENm5rxC75pnXL4UtGaW4xY5RrBjjAfDE-RMsnXIo/edit#heading=h.391796of8f3u)
 * [LEMMA Test-beams](https://github.com/miniDT/miniDT/wiki/LEMMA-Test-Beams) documentation
