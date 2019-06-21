@@ -1,6 +1,6 @@
 # miniDT SW and analysis documentation
 
-![Numbering and RF](http://amapane.web.cern.ch/amapane/miniDT/miniDT-Numbering.png)
+![Numbering and RF](http://www.cern.ch/amapane/miniDT/miniDT-Numbering.png)
 
 * [DAQ info](https://docs.google.com/document/d/1NVf-md4wWbzJiuXBUGNGjXEyVKH1HYy9dnekqHxCBdQ/edit)
 * [40 MHz Readout](https://docs.google.com/document/d/1iOmENm5rxC75pnXL4UtGaW4xY5RrBjjAfDE-RMsnXIo/edit#heading=h.391796of8f3u)
