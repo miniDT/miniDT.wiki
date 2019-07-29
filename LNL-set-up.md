@@ -1,0 +1,1 @@
+![Setup of Run 617](http://www.cern.ch/amapane/miniDT/Run617_Setup.jpg)
