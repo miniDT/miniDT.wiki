@@ -10,6 +10,8 @@ See plots here http://amapane.web.cern.ch/amapane/miniDT/Occupancy/
    * L4, W15 
 
 **Transient problems**
+Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.google.com/site/lemmatestbeam2018/home/dt-logbook?authuser=0).
+
 * Ch1 
    * L2 W1 in runs 331, 332, OK in September18 TB (453-457); again in LNL (617-619)
 * Ch2 
