@@ -46,9 +46,9 @@ Annotated:
 | Runs | comments | 
 |------|---------|
 | 258 | mu+ 22 GeV |
-| 259-260 | mu+ 22 GeV; *reversed B* |
-| 261 | mu+ 18 GeV *I=-850A* |
-| 262 | mu+ 18 GeV; *I=+850A*; energy might have changed during run|
+| 259-260 | mu+ 22 GeV; **reversed B** |
+| 261 | mu+ 18 GeV **I=-850A** |
+| 262 | mu+ 18 GeV; **I=+850A**; energy might have changed during run|
 | 263 | mu+ 22 GeV |
 |     | _runs inbetween for various tests, with/without target_ |
 | _since run 309_ | _Corrected swap of bits #2,3 of (1,138) in HW_ |
@@ -80,13 +80,13 @@ Annotations:
 
 | Runs | comments | 
 |------|---------|
-| 453 | mu+ **22 GeV**, S1; reversed B |
-| 454 | mu+ 22 GeV, **S1+Jura+JP**; reversed B |
+| 453 | mu+ **22 GeV**, S1; **reversed B** |
+| 454 | mu+ 22 GeV, **S1+Jura+JP**; **reversed B** |
 | 456 | mu+ 22 GeV, **S1+Jura+JP** |
 | 457 | mu+ **22 GeV**, S1 |
 | 460-462 | mu+ **26 GeV**, S1 |
-| 463 | mu+ **26 GeV**, S1; reversed B |
-| 465 | mu+ **32 GeV**, S1; reversed B |
+| 463 | mu+ **26 GeV**, S1; **reversed B** |
+| 465 | mu+ **32 GeV**, S1; **reversed B** |
 | 466 | mu+ **32 GeV**, S1 |
 | 467 | mu+ **30 GeV**, S1 |
 | _468-486_ | _positron calibration runs_ |
