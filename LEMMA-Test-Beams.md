@@ -39,13 +39,16 @@ Full list of good runs:
 * mu+: 258 259 260 261 262 263
 * e+: 331 332 333 334 335 336 337 338 339 340 343 344 345 346 347 348 349 351 352 353
 
+Magnetic field: BL=1.7476*2 Tm for a current of 580A
+
 Annotated:
 
 | Runs | comments | 
 |------|---------|
-| 258-260 | mu+ 22 GeV |
-| 261 | mu+ 18 GeV |
-| 262 | mu+ 18 GeV ; energy might have changed during run|
+| 258 | mu+ 22 GeV |
+| 259-260 | mu+ 22 GeV; *reversed B* |
+| 261 | mu+ 18 GeV *I=-850A* |
+| 262 | mu+ 18 GeV; *I=+850A*; energy might have changed during run|
 | 263 | mu+ 22 GeV |
 |     | _runs inbetween for various tests, with/without target_ |
 | _since run 309_ | _Corrected swap of bits #2,3 of (1,138) in HW_ |
@@ -71,15 +74,20 @@ Full list of good runs:
 * mu+: 453 454 456 457 460 461 462 463 465 466 467
 * e+: 501 502 503 505 506 507 508 509 510 511 512 513 516 519 520 523 524 525 526 528 529 530 531 532 533
 
+Magnetic field: BL=2.01*2 Tm for 830 A (note: different magnet wrt August)
+
 Annotations:
 
 | Runs | comments | 
 |------|---------|
-| 453 | mu+ **22 GeV**, S1 |
-| 454-456 | mu+ 22 GeV, **S1+Jura+JP** |
+| 453 | mu+ **22 GeV**, S1; reversed B |
+| 454 | mu+ 22 GeV, **S1+Jura+JP**; reversed B |
+| 456 | mu+ 22 GeV, **S1+Jura+JP** |
 | 457 | mu+ **22 GeV**, S1 |
-| 460-463 | mu+ **26 GeV**, S1 |
-| 465-466 | mu+ **32 GeV**, S1 |
+| 460-462 | mu+ **26 GeV**, S1 |
+| 463 | mu+ **26 GeV**, S1; reversed B |
+| 465 | mu+ **32 GeV**, S1; reversed B |
+| 466 | mu+ **32 GeV**, S1 |
 | 467 | mu+ **30 GeV**, S1 |
 | _468-486_ | _positron calibration runs_ |
 | _489-500_ | _tests_ |
