@@ -18,7 +18,7 @@ Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.
    * L1 W3 in runs 331, 332; OK in September18 TB (453-457); again in LNL (617-618); partially efficient in 619?
 
 ## Disconnetted HVs
-* Ch1, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
+* Ch3, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000261_wide.png <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000453_wide.png <br/>
