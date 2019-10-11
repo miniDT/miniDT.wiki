@@ -17,6 +17,20 @@ Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.
 * Ch2 
    * L1 W3 in runs 331, 332; OK in September18 TB (453-457); again in LNL (617-618); partially efficient in 619?
 
+## Mezzanine channel swap
+* In LNL runs (617-763), in Ch1, there is a swap in the 12th column: L1<->L2 and L3<->L4 (hardware channels 45 to 48)
+These corresponds to Virtex0, mezzanine 1, connector K2.
+* In August TB no such swap was visible.
+* In September TB the swap appeared in chamber 3. This is consistent with the suspect mezzanine being moved to Virtex1, mezzanine 1.
+* Run 764: Tried to swap cables of chamber 1 with those of ch 3 on the chamber side: the problem appears in the same channels, hence it cannot be due to chambers or cables
+* Run 766: Tried to swap mezzanine 1 between the two Virtex. Now the problem appears in chamber 3 -> the problem is indeed the mezzanine
+
+**The problematic mezzanine is currently on Virtex 1 and marked "SWAP 45-46, 47-48" -> hence the swap is now on Chamber 3!**
+
+
+ 
+
+
 ## Disconnetted HVs
 * Ch3, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
