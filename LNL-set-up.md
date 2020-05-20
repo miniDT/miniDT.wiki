@@ -1,4 +1,4 @@
-## Set-up for runs 617-620
+## Set-up for runs 617-620 and 761-766
 ![Setup of Run 617](http://www.cern.ch/amapane/miniDT/Run617_Setup.jpg)
 
 Notes: CH1, W12: swapped L1<->L2 and L3<->L3. (see slides below). See the description of this problem in Known Issues.
