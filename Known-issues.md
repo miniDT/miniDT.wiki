@@ -38,3 +38,8 @@ http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000261_wide.png <br
 http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000453_wide.png <br/>
 and also the time boxes:
  ![](http://amapane.web.cern.ch/amapane/miniDT/Ch3_L1_W4-5.png)
+
+
+## "sparks"
+Events with hits in all channels, with low drift times in events with external trigger -> apparently a signal is induced on all channels including trigger ones?
+cf. [slide 10 of this presentation](https://www.dropbox.com/s/cnd5h763oqiqonf/190624-HitMult.pdf?dl=0).
