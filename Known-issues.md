@@ -13,7 +13,7 @@ _Can these be related to disconnected HVs during initial testing, do we have a l
 _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
 
 ### "Transient" dead channels
-(Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.google.com/site/lemmatestbeam2018)/home/dt-logbook?authuser=0).
+(Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.google.com/site/lemmatestbeam2018/home/dt-logbook?authuser=0).
 
 * Ch1 
    * L2 W1 in runs 331, 332, OK in September18 TB (453-457); again in LNL (617-619)
