@@ -37,6 +37,8 @@ Monitoring: script to automatically find dead channels and compare to the list o
 
 
 ## Mezzanine channel swap
+Analysis: cf. [slide 12-23 of this presentation](https://www.dropbox.com/s/x91k01fhmrpd4wz/190801-LNLRuns.pdf?dl=0)
+
 * In LNL runs (617-763), in Ch1, there is a swap in the 12th column: L1<->L2 and L3<->L4 (hardware channels 45 to 48)
 These corresponds to Virtex0, mezzanine 1, connector K2.
 * In August TB no such swap was visible.
@@ -46,9 +48,10 @@ These corresponds to Virtex0, mezzanine 1, connector K2.
 
 **The problematic mezzanine is currently on Virtex 1 and marked "SWAP 45-46, 47-48" -> hence the swap is now on Chamber 3!**
 
-_For monitoring: monitor the distribution of segment local x; channel swaps appear as a ~cell-wide hole_
- 
+_For monitoring: monitor the distribution of segment local x; channel swaps appear as a ~1.5 cell-wide hole_ for 4/4hits segments, or two half-cell holes separated by half cell for 3/4hits segments, like eg in run 760 (left: original hits; right: after software-swapping L2<->L1 and L3<->L4 in column 12):
 
+<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766.png" alt="Original" width="450"/>
+<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766_swap.png" alt="Fixed" width="450"/>
 
 ## Disconnetted I-beam HVs 
 * Ch3, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
