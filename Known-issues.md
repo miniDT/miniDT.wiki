@@ -1,15 +1,12 @@
 ## Dead channels
 
 See plots here http://amapane.web.cern.ch/amapane/miniDT/Occupancy/
-Dead channel 
 
-
+These appear to be permanently dead:
 * Ch0
    * L2 W10, W14
    * L3 W4, W8, W9,
    * L4 W3, W13
-* Ch3
-   * L4, W15 
 
 _Can these be related to disconnected HVs during initial testing, do we have a list or log?_<br/>
 _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
