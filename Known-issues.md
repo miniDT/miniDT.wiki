@@ -50,8 +50,8 @@ These corresponds to Virtex0, mezzanine 1, connector K2.
 
 _For monitoring: monitor the distribution of segment local x; channel swaps appear as a ~1.5 cell-wide hole_ for 4/4hits segments, or two half-cell holes separated by half cell for 3/4hits segments, like eg in run 760 (left: original hits; right: after software-swapping L2<->L1 and L3<->L4 in column 12):
 
-<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766.png" alt="Original" width="400"/>
-<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766_swap.png" alt="Fixed" width="400"/>
+<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766.png" alt="Original" width="300"/>
+<img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766_swap.png" alt="Fixed" width="300"/>
 
 ## Disconnetted I-beam HVs 
 * Ch3, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
