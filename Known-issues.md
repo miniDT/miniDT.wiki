@@ -1,6 +1,8 @@
 ## Dead channels
 
 See plots here http://amapane.web.cern.ch/amapane/miniDT/Occupancy/
+Dead channel 
+
 
 * Ch0
    * L2 W10, W14
@@ -15,13 +17,24 @@ _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
 ### "Transient" dead channels
 (Note: in August TB, last column of chamber 2 was masked, cf [log](https://sites.google.com/site/lemmatestbeam2018/home/dt-logbook?authuser=0).
 
-* Ch1 
-   * L2 W1 in runs 331, 332, OK in September18 TB (453-457); again in LNL (617-619)
-* Ch2 
-   * L1 W3 in runs 331, 332; OK in September18 TB (453-457); again in LNL (617-618); partially efficient in 619?
+| Channel                         | Ch1L2W1 | Ch1L4W15 | Ch2L1W3 | Ch2L2W4 | Ch2L4W4 | Ch3L4W15| 
+|---------------------------------|:-------:|:--------:|:-------:|:-------:|:-------:|:-------:|
+| Aug TB (331-339)                |    X    |    -     |    X    |    -    |    -    |    X    |
+| Sept18 TB (453-467)             |    -    |    -     |   -     |    -    |    -    |    X    |
+| LNL 617-618                     |    X    |    -     | few hits|    -    |    X    |    X    |
+| LNL 619                         |    X    |    -     | few hits|    -    | few hits|    X    |
+| LNL 761                         |    -    |    -     |    -    |    X    |    X    |    X    | 
+| LNL 763                         |    -    |    -     |    -    |    X    |    -    |    X    | 
+| LNL 764 (swapped cables ch1<->3)|    -    |    X     |    -    |    X    |    -    |    -    |
+| LNL 766 (swapped mezzanines)    |    -    |    -     |    -    |    X    |    -    |    X    |
 
-_Could be due to problems with connectors/mezzanines?_<br/>
-Action: put in place a script to automatically find dead channels and compare to the list of permanent ones.
+Some observations: 
+* Ch3L4W15 moved to Ch1L4W15 when cable was swapped -> it is likely a cable problem
+* No effect with mezzanine swap -> problem is not due to mezzanines
+
+
+<br/>
+Monitoring: script to automatically find dead channels and compare to the list of permanent ones.
 
 
 ## Mezzanine channel swap
