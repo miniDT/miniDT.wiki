@@ -54,14 +54,19 @@ _For monitoring: monitor the distribution of segment local x; channel swaps appe
 <img src="http://www.cern.ch/amapane/miniDT/Occ_nts_Run000766_swap.png" alt="Fixed" width="300"/>
 
 ## Disconnetted I-beam HVs 
-* Ch3, L1, W4-5: HV to I between these cells (TBC), cf these plots: <br/>
-http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
-http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000261_wide.png <br/>
-http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000453_wide.png <br/>
-and also the time boxes:
+* Ch3, L1, W4-5: HV to I between these cells, can be seen in single-cell time boxes:
  ![](http://amapane.web.cern.ch/amapane/miniDT/Ch3_L1_W4-5.png)
 
-_For monitoring: use distribution of segment local x; problems appears as a thin gap. Also visible in time boxes, but harder to spot._ 
+The problem is well visible in Run 261, 453 and (with less stat) 763.
+
+The problem was spotted looking at hit position distributions: <br/>
+http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
+
+and segment extrapolation to the scintillator plane:
+http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000261_wide.png <br/>
+http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000453_wide.png <br/>
+
+_For monitoring: either monitor all individual time boxes, or use hit or segment distributions, although it is difficult to spot if statistics is not very large._ 
  
 
 ## "sparks"
