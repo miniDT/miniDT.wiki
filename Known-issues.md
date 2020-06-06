@@ -27,6 +27,7 @@ _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
 
 Some observations: 
 * (1) Ch3L4W15 moved to Ch1L4W15 when cable was swapped -> it is likely a cable problem.
+**TRY REPLACing THE YAMAICHI CABLE ON THE RIGHTMOST CONNECTOR OF Ch3 (ie fourth chamber, on the top)**
 * No effect with mezzanine swap -> problem is not due to mezzanines
 * (2) Run 763 was taken immediately after 761; the only difference was moving the scintillators. Ch2L4W4 re-started working. Could it be some false contact on the chamber? We should try swapping cables for Ch2 and 0.
 
