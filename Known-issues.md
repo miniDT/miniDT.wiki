@@ -60,7 +60,7 @@ _For monitoring: monitor the distribution of segment local x; channel swaps appe
 * Ch3, L1, W4-5: HV to I between these cells, can be seen in single-cell time boxes:
  ![](http://amapane.web.cern.ch/amapane/miniDT/Ch3_L1_W4-5.png)
 
-The problem is well visible in Run 261, 453 and (with less stat) 763. It is still visible in Run900.
+The problem is well visible in Run 261, 453 and (with less stat) 763. 
 
 The problem was spotted looking at hit position distributions: <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
@@ -68,6 +68,9 @@ http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
 and segment extrapolation to the scintillator plane:
 http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000261_wide.png <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Segments/SegPos_Run000453_wide.png <br/>
+
+The problem is still visible in Run900, however in this run the time boxes are less smeared and the overall cell occupancy is lower; I think this is because the trigger runs on that chamber, so the cell is less likely to be used to generate triggers.
+
 
 _For monitoring: either monitor all individual time boxes, or use hit or segment distributions, although it is difficult to spot if statistics is not very large._ 
  
