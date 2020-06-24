@@ -47,8 +47,8 @@ These corresponds to Virtex0, mezzanine 1, connector K2.
 * In September TB the swap appeared in chamber 3. This is consistent with the suspect mezzanine being moved to Virtex1, mezzanine 1.
 * Run 764: Tried to swap cables of chamber 1 with those of ch 3 on the chamber side: the problem appears in the same channels, hence it cannot be due to chambers or cables
 * Run 766: Tried to swap mezzanine 1 between the two Virtex. Now the problem appears in chamber 3 -> the problem is indeed the mezzanine
-
 **The problematic mezzanine is currently on Virtex 1 and marked "SWAP 45-46, 47-48" -> hence the swap is now on Chamber 3!**
+* Run 900: Problem still present in Ch3
 
 _For monitoring: monitor the distribution of segment local x; channel swaps appear as a ~1.5 cell-wide hole_ for 4/4hits segments, or two half-cell holes separated by half cell for 3/4hits segments, like eg in run 760 (left: original hits; right: after software-swapping L2<->L1 and L3<->L4 in column 12):
 
