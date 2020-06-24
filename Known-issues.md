@@ -31,7 +31,7 @@ Some observations:
 * No effect with mezzanine swap -> problem is not due to mezzanines
 * (2) Run 763 was taken immediately after 761; the only difference was moving the scintillators. Ch2L4W4 re-started working. Could it be some false contact on the chamber? We should try swapping cables for Ch2 and 0.
 
-
+Note that ch0 and ch1 have been swapped at some point around run 800 (cf. [this document](https://docs.google.com/document/d/1Gs_ERhHFxQnFZcFvuTtvFoi62QGpYUzrPodWLF9XKuA/edit))
 
 <br/>
 Monitoring: script to automatically find dead channels and compare to the list of permanent ones.
