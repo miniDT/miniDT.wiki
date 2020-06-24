@@ -24,14 +24,15 @@ _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
 | LNL 763                         |    -    |    -     |    -    |    X    |    -    |    X    | 
 | LNL 764 (swapped cables ch1<->3)|    -    |    X(1)  |    -    |    X    |    -    |    -    |
 | LNL 766 (swapped mezzanines)    |    -    |    -     |    -    |    X    | few hits|    X    |
-| LNL 900 (3)                     |    -    |    -     |    -    |    -    |    -    |    X    |
+| LNL 900 (3)                     |   X(3)  |    -     |    -    |    -    |    -    |    X    |
 
 Some observations: 
 * (1) Ch3L4W15 moved to Ch1L4W15 when cable was swapped -> it is likely a cable problem.
 **TRY REPLACing THE YAMAICHI CABLE ON THE RIGHTMOST CONNECTOR OF Ch3 (ie fourth chamber, on the top)**
 * No effect with mezzanine swap -> problem is not due to mezzanines
 * (2) Run 763 was taken immediately after 761; the only difference was moving the scintillators. Ch2L4W4 re-started working. It seems to be only partially working in 766. Could it be some false contact on the chamber? We should try swapping cables for Ch2 and 0.
-* (3) internal trigger. Ch0 and Ch1 have been swapped at some point around run 800 (cf. [this document](https://docs.google.com/document/d/1Gs_ERhHFxQnFZcFvuTtvFoi62QGpYUzrPodWLF9XKuA/edit)). Very few hits in the last column of Ch2: it is not covered by trigger? 
+* (3) internal trigger. Ch0 and Ch1 have been swapped at some point around run 800 (cf. [this document](https://docs.google.com/document/d/1Gs_ERhHFxQnFZcFvuTtvFoi62QGpYUzrPodWLF9XKuA/edit)) so the dead Ch1L2W1 appears in Ch0 and all deads of Ch0 in Ch1
+Very few hits in the last column of Ch2: it is not covered by trigger? 
 Also, Ch2L2W4 apparently restarted working - Could it be some false contact on the chamber?
 
 <br/>
