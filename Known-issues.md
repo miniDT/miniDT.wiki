@@ -23,15 +23,16 @@ _Is any of these recoverable (eg. replace wires), esp. in Ch0?_
 | LNL 761                         |    -    |    -     |    -    |    X    |    X(2) |    X    | 
 | LNL 763                         |    -    |    -     |    -    |    X    |    -    |    X    | 
 | LNL 764 (swapped cables ch1<->3)|    -    |    X(1)  |    -    |    X    |    -    |    -    |
-| LNL 766 (swapped mezzanines)    |    -    |    -     |    -    |    X    |    -    |    X    |
+| LNL 766 (swapped mezzanines)    |    -    |    -     |    -    |    X    | few hits|    X    |
+| LNL 900 (3)                     |    -    |    -     |    -    |    -    |    -    |    X    |
 
 Some observations: 
 * (1) Ch3L4W15 moved to Ch1L4W15 when cable was swapped -> it is likely a cable problem.
 **TRY REPLACing THE YAMAICHI CABLE ON THE RIGHTMOST CONNECTOR OF Ch3 (ie fourth chamber, on the top)**
 * No effect with mezzanine swap -> problem is not due to mezzanines
-* (2) Run 763 was taken immediately after 761; the only difference was moving the scintillators. Ch2L4W4 re-started working. Could it be some false contact on the chamber? We should try swapping cables for Ch2 and 0.
-
-Note that ch0 and ch1 have been swapped at some point around run 800 (cf. [this document](https://docs.google.com/document/d/1Gs_ERhHFxQnFZcFvuTtvFoi62QGpYUzrPodWLF9XKuA/edit))
+* (2) Run 763 was taken immediately after 761; the only difference was moving the scintillators. Ch2L4W4 re-started working. It seems to be only partially working in 766. Could it be some false contact on the chamber? We should try swapping cables for Ch2 and 0.
+* (3) internal trigger. Ch0 and Ch1 have been swapped at some point around run 800 (cf. [this document](https://docs.google.com/document/d/1Gs_ERhHFxQnFZcFvuTtvFoi62QGpYUzrPodWLF9XKuA/edit)). Very few hits in the last column of Ch2: it is not covered by trigger? 
+Also, Ch2L2W4 apparently restarted working - Could it be some false contact on the chamber?
 
 <br/>
 Monitoring: script to automatically find dead channels and compare to the list of permanent ones.
@@ -58,7 +59,7 @@ _For monitoring: monitor the distribution of segment local x; channel swaps appe
 * Ch3, L1, W4-5: HV to I between these cells, can be seen in single-cell time boxes:
  ![](http://amapane.web.cern.ch/amapane/miniDT/Ch3_L1_W4-5.png)
 
-The problem is well visible in Run 261, 453 and (with less stat) 763.
+The problem is well visible in Run 261, 453 and (with less stat) 763. It is still visible in Run900.
 
 The problem was spotted looking at hit position distributions: <br/>
 http://amapane.web.cern.ch/amapane/miniDT/Occupancy/Occ_Run000261_wide.png <br/>
