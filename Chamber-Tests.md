@@ -2,7 +2,7 @@ For discussion and motivation, cf. [known issues](https://github.com/miniDT/mini
 
 ### Tests to be done
 
-* Replace the yamaichi cable on the rightmost connector(s) of Ch3  (ie fourth chamber, on the top) and take a new run; this is expected to solve dead cell Ch3L4W15
+* Replace the yamaichi cable on the rightmost connector(s) of Ch3  (ie fourth chamber, on the top) and take a new run; this is expected to solve dead cell Ch3L4W15. 
 
 * Are additional mezzanines available? If so, try replacing the mezzanine on Virtex 1 (marked "SWAP 45-46, 47-48") and take some runs; if no other problems appear this would solve the channel swap in Ch3, 12th column
 
