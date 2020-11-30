@@ -4,8 +4,8 @@
 Notes: CH1, W12: swapped L1<->L2 and L3<->L3. (see slides below). See the description of this problem in Known Issues.
 
 ## Results
-* [Some studies on Hit Multiplicity](https://www.dropbox.com/s/cnd5h763oqiqonf/190624-HitMult.pdf?dl=0)
-* [Residuals and resolution](https://www.dropbox.com/s/x91k01fhmrpd4wz/190801-LNLRuns.pdf?dl=0)
+* [Some studies on Hit Multiplicity](https://www.dropbox.com/s/cnd5h763oqiqonf/190624-HitMult.pdf?dl=0) (runs: 617-620)
+* [Residuals and resolution](https://www.dropbox.com/s/x91k01fhmrpd4wz/190801-LNLRuns.pdf?dl=0) (runs: 617-620)
 
 ## Run list
 * 617-620 External triggers, placed in different positions to test different angles. 
